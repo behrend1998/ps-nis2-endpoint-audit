@@ -1,0 +1,10 @@
+# Generierte Audit-Berichte (enthalten ggf. interne System- & Sicherheitsdaten)
+reports/
+*.html
+*.csv
+*.json
+
+# OS & Editor
+Thumbs.db
+.vscode/
+*.log
