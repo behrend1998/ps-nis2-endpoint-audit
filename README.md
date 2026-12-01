@@ -35,6 +35,12 @@ flowchart LR
 
 ---
 
+## Vorschau (HTML5 Compliance-Dashboard)
+
+![NIS-2 Endpoint Compliance Dashboard](docs/dashboard-preview.jpg)
+
+---
+
 ## Projektstruktur
 
 ```text
