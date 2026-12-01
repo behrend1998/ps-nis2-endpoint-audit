@@ -69,6 +69,7 @@ function Export-Nis2HtmlReport {
   .table-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
   th, td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th:nth-child(1), td:nth-child(1), th:nth-child(2), td:nth-child(2) { white-space: nowrap; }
   th { color: var(--muted); background: rgba(15,23,42,.45); }
   code { background: rgba(15,23,42,.7); color: #7dd3fc; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.85em; }
   .badge { padding: 3px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; display: inline-block; }
