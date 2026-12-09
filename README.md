@@ -27,7 +27,7 @@ Aus meiner Umschulung heraus wollte ich prüfen können, wie sich Sicherheitsanf
 ```mermaid
 flowchart LR
     A["Windows 10/11 Endpoint"] --> B["ps-nis2-endpoint-audit<br/>(12 Art. 21 Kontrollen)"]
-    B --> C["HTML-Audit-Dashboard<br/>& CSV-Nachweis"]
+    B --> C["HTML-Prüfbericht<br/>& CSV-Nachweis"]
     B --> D["Anonymisierter JSON-Export<br/>(-Anonymize -ExportJson)"]
     D --> E["ai-log-analyzer + Ollama<br/>(100 % lokal / offline)"]
     E --> F["Priorisierter Maßnahmenplan<br/>(kein Cloud-Datenabfluss)"]
@@ -35,7 +35,7 @@ flowchart LR
 
 ---
 
-## Vorschau (HTML5 Compliance-Dashboard)
+## Vorschau (HTML-Prüfbericht)
 
 ![NIS-2 Endpoint Compliance Dashboard](docs/dashboard-preview.jpg)
 
@@ -73,7 +73,7 @@ python ..\ai-log-analyzer\src\main.py --input .\reports\NIS2_Audit_*.json --prov
 ```
 
 > **Hinweis:** Für eine vollständige Prüfung von BitLocker und lokalen Konten sollte PowerShell **als Administrator** gestartet werden. Ohne Adminrechte läuft das Skript dennoch stabil und kennzeichnet nicht abrufbare Prüfungen transparent als `INFO`.  
-> Dieses Tool dient als technischer Quick-Check für Endpoints und ersetzt keine vollständige rechtliche oder organisatorische NIS-2-Zertifizierung.
+> Dieses Skript dient als technische Basisprüfung für Arbeitsplatzrechner und ersetzt keine vollständige rechtliche oder organisatorische NIS-2-Zertifizierung.
 
 ---
 
