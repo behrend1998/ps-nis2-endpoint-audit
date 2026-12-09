@@ -79,5 +79,4 @@ python ..\ai-log-analyzer\src\main.py --input .\reports\NIS2_Audit_*.json --prov
 
 ## Autor
 
-**Jan Behrend** – Angehender Fachinformatiker für Systemintegration (FISI)  
-Fokus: Endpoint-Security, NIS-2-Cyberhygiene, Microsoft Intune / Entra ID, PowerShell & datenschutzkonforme lokale KI.
+**Jan Behrend** – [github.com/behrend1998](https://github.com/behrend1998)
