@@ -5,8 +5,8 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?logo=windows&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-22c55e)
 
-Ein technisches **PowerShell-Compliance- & Hardening-Audit-Tool für Windows-10/11-Clients**, angelehnt an die technischen Risikomanagementmaßnahmen der **EU-Richtlinie NIS-2 (Artikel 21 Abs. 2)**.  
-Es prüft 12 konkrete Endpoint-Kontrollen, berechnet einen prozentualen **Compliance-Score** und erzeugt **HTML-, CSV- und JSON-Nachweise** – direkt kompatibel mit einer **100 % offline & NIS-2-konformen KI-Auswertung** über [ai-log-analyzer](https://github.com/behrend1998/ai-log-analyzer) (Ollama).
+Ein technischer **PowerShell-Basischeck für Systemhärtung, Zugriffskontrolle, Patch-Stand & Protokollierung** auf Windows-10/11-Clients – orientiert an **NIS-2 (Artikel 21 Abs. 2)** und den Grundwerten des **BSI IT-Grundschutzes** (*Vertraulichkeit, Integrität, Verfügbarkeit*).  
+Aus meiner Umschulung heraus wollte ich prüfen können, wie sich Sicherheitsanforderungen konkret technisch messen lassen: Das Tool prüft 12 Kontrollpunkte, berechnet einen Prozent-Score und erzeugt **HTML-, CSV- und JSON-Nachweise**, die sich direkt **100 % offline** über [ai-log-analyzer](https://github.com/behrend1998/ai-log-analyzer) (Ollama) auswerten lassen.
 
 ---
 
